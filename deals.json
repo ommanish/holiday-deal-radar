@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-29T08:06:00Z",
+  "updatedAt": "2026-11-30T08:05:00Z",
   "currency": "USD",
   "deals": [
     {
@@ -232,7 +232,7 @@
       "productKey": "apple-ipad-11-inch-wifi-128gb",
       "name": "Apple iPad (A16) 11-inch Wi‑Fi 128GB",
       "retailer": "Target",
-      "price": 379.99,
+      "price": 399.99,
       "was": 449.99,
       "image": "https://target.scene7.com/is/image/Target/GUEST_9788221c-732b-424b-841e-b283634cddc9?fmt=pjpeg&hei=600&wid=600",
       "condition": "New · Holiday deal",
@@ -241,11 +241,11 @@
         "Online",
         "Store / pickup"
       ],
-      "ends": "No end date stated",
+      "ends": "Sale end date not confirmed",
       "url": "https://www.target.com/p/-/A-85966318",
-      "note": "Sold directly by Target. In stock with shipping and pickup availability subject to ZIP/store selection. Target lists $449.99 as the regular price; current live price verified at $379.99.",
+      "note": "Target lists $399.99 against a $449.99 retailer reference, with In Stock and purchase options. Previously checked at $379.99. Confirm delivery or pickup availability for your location.",
       "comparisonType": "retailer-reference",
-      "verifiedAt": "2026-11-27",
+      "verifiedAt": "2026-11-30",
       "priority": 16
     },
     {
@@ -268,27 +268,6 @@
       "comparisonType": "retailer-reference",
       "verifiedAt": "2026-11-29",
       "priority": 17
-    },
-    {
-      "id": "best-buy-sony-wh-1000xm5-noise-cancelling-headphones",
-      "productKey": "sony-wh-1000xm5-noise-cancelling-headphones",
-      "name": "Sony WH-1000XM5 Noise-Cancelling Headphones",
-      "retailer": "Best Buy",
-      "price": 169.99,
-      "was": 398,
-      "image": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6505/6505727_sd.jpg;maxHeight=640;maxWidth=550;format=webp",
-      "condition": "New · Holiday deal",
-      "category": "Headphones",
-      "channels": [
-        "Online",
-        "Store / pickup"
-      ],
-      "ends": "End date not confirmed; while supplies last",
-      "url": "https://www.bestbuy.com/product/sony-wh-1000xm5-wireless-noise-cancelling-over-the-ear-headphones-black/6505727",
-      "note": "Sold by Best Buy. Shipping and pickup were offered when checked. The $398 comparison is retailer-listed and may not reflect the recent street price.",
-      "comparisonType": "retailer-reference",
-      "verifiedAt": "2026-11-29",
-      "priority": 18
     },
     {
       "id": "best-buy-hp-omnibook-5-14-oled-256gb",
